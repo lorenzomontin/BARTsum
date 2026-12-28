@@ -1,4 +1,7 @@
 .ipynb_checkpoints/
 models/
 myenv/
-data/
+data/raw/
+data/processed/
+__pycache__/
+*py[cod]
