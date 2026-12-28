@@ -1,0 +1,22 @@
+# BARTsum v2 project instructions
+
+- Preserve the v1 files. Current work happens on branch bartsum-v2.
+- Work script-first: reusable code in src/bartsum/, tests in tests/.
+- The BARTv2.md currently on this branch is an older plan. Ignore its DCH-2 instructions.
+- Current dataset decision: Gepe55o for development now; Frames later as a separate evaluation.
+- Implement one small slice at a time. Current slice: Gepe55o data preparation only.
+- Do not implement BART, FastAPI, Docker, or GCP in this slice.
+- Use the Python standard library for data preparation and unittest for tests.
+- Development environment is Debian; use python3 rather than python.
+- Map source role client to customer; keep agent as agent.
+- Read satisfaction from ground_truth.satisfaction.
+- Read resolution_status from generation_spec.outcome.
+- Keep quality_score separate. Never copy it into satisfaction_score.
+- Labels are synthetic specification labels, not human annotations or observed CSAT.
+- Remove exact normalized duplicate dialogue text before splitting.
+- Record removed duplicate IDs in a manifest.
+- Use deterministic satisfaction-stratified splits with seed 42 and ratios 70/15/15.
+- Split by complete dialogue and keep the test set untouched.
+- Gitignore raw and processed data.
+- Run tests after changes and report the exact command and result.
+- Do not commit, push, install cloud resources, or deploy without explicit approval.
