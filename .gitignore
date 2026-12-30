@@ -3,5 +3,8 @@ models/
 myenv/
 data/raw/
 data/processed/
+eval/baseline/outputs.jsonl
+eval/baseline/manifest.json
+eval/baseline/review_filled.md
 __pycache__/
 *py[cod]
